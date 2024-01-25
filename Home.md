@@ -22,8 +22,8 @@ GRIS OSCURO: #4B4A4A
 ROJO: #C9FCEA
 ### ![](https://hexcol.com/ff5f56.png)
 
-#diagrama de flujo
+# diagrama de flujo
 ![Untitled Workspace](https://github.com/Marcelogr04/P2_Vota/assets/122291630/8bfe0e2a-725c-4294-aeb7-7bdb1eecaa87)
 
-#wireframe 
+# wireframe 
 ![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/bbaa99f1-8d98-407f-be5c-c73b0ab1ffea)
