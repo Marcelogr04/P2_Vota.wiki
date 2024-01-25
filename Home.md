@@ -1,3 +1,5 @@
+
+![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/15514861-3b5c-44ab-b7c1-3fd8fc4adf74)
 # Documantación de los wireframe y el diagrama de flujo
 Las 2 fuentes de texto que hemos elegido són las siguiente:
 
@@ -27,3 +29,7 @@ ROJO: #C9FCEA
 
 # wireframe 
 ![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/bbaa99f1-8d98-407f-be5c-c73b0ab1ffea)
+![Untitled (1)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/ebd1d097-2f26-4c2f-be6d-d39a129814e5)
+![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/5e416c4b-1b22-405a-b4ee-b6bc9f897c59)
+![Untitled (2)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/160ba683-7b88-4728-94d7-977c7bb4547a)
+
