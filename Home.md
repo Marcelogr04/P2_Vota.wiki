@@ -1,5 +1,3 @@
-
-![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/15514861-3b5c-44ab-b7c1-3fd8fc4adf74)
 # Documantación de los wireframe y el diagrama de flujo
 Las 2 fuentes de texto que hemos elegido són las siguiente:
 
