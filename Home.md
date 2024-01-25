@@ -30,4 +30,4 @@ ROJO: #C9FCEA
 ![Untitled (1)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/ebd1d097-2f26-4c2f-be6d-d39a129814e5)
 ![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/5e416c4b-1b22-405a-b4ee-b6bc9f897c59)
 ![Untitled (2)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/160ba683-7b88-4728-94d7-977c7bb4547a)
-
+![Untitled (3)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/c121ea68-5573-4e96-9adb-963f5ca22be5)
