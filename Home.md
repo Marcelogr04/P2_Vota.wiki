@@ -31,3 +31,5 @@ ROJO: #C9FCEA
 ![Untitled](https://github.com/Marcelogr04/P2_Vota/assets/122291630/5e416c4b-1b22-405a-b4ee-b6bc9f897c59)
 ![Untitled (2)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/160ba683-7b88-4728-94d7-977c7bb4547a)
 ![Untitled (3)](https://github.com/Marcelogr04/P2_Vota/assets/122291630/c121ea68-5573-4e96-9adb-963f5ca22be5)
+![Captura de pantalla de 2024-01-25 16-32-44](https://github.com/Marcelogr04/P2_Vota/assets/122291630/2640db4b-40aa-4bd0-8f76-7fdc9f68a990)
+![Captura de pantalla de 2024-01-25 16-33-07](https://github.com/Marcelogr04/P2_Vota/assets/122291630/a4b62444-0cc5-4dc7-a14e-4ee9c66c145f)
